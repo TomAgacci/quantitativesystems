@@ -12,7 +12,7 @@ Additional systems are included according to their ability to reconstruct missin
 | 4 | Twin Poles Global Tightrope Quantitative | $y-y_1=m(x-x_1)$ | Conditional | Yes | Yes | Yes |
 | 5 | Kool Quantitative | $y=\alpha x+\beta$ | Conditional | Yes | Yes | Yes |
 | 6 | Zero Circle Math Quantitative | $X=e^{i2\pi x/P}$ | Modulo $P$ | Circular | Yes | Yes |
-| 7 | Zero Circle Mathematics Quantitative (ZCMS) | $\Delta=\operatorname{Arg}(Y\overline X)$ | Modulo $P$ | Circular | Yes | Yes |
+| 7 | Zero Circle Mathematics Quantitative (ZCMS) | X = e⁽ⁱ²πˣ⁄ᴾ⁾ | Modulo $P$ | Circular | Yes | Yes |
 | 8 | Unified X-to-Y Quantitative | $A=e^{i(\theta_x+\Delta/2)}$ | Modulo $P$ | Circular | Yes | Yes |
 | 9 | Meacham Quantitative | $\frac{x\sqrt{-y}}{y\sqrt{-x}}=\frac{-y\sqrt{x}}{-x\sqrt y}$ | Yes | Yes | Yes | Yes |
 | 10 | Integral Opposite Quantitative | $F(x)=\int f(x)\,dx$ | Conditional | Yes | Yes | Yes |
