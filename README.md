@@ -92,7 +92,7 @@ f′(x) = −y(x)
 
 f(x) = −∫ y(x) dx + C
 
-
+------------------------------------------------------------------------------------
 MOD 420 Reference from Public Domain, see license at the bottom of the readme
 # MOD 420 QUANTITATIVE SYSTEM
 
