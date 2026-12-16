@@ -1,3 +1,51 @@
+# 1. HSN Quantitative Systems Master Table
+
+The following table places every supplied system under the common classification **Quantitative System**.
+
+Additional systems are included according to their ability to reconstruct missing data, solve variables, identify relationships, or generate predictions.
+
+| # | Quantitative System | Primary Mathematical Structure | Determines `x,y` | Determines Slope | Completes Partial Data | Generates Additional Values |
+|---|---|---|---|---|---|---|
+| 1 | Right Hand Quantitative | $y=f(x)$ | Conditional | Yes | Yes | Yes |
+| 2 | Left Hand Quantitative | $x=g(y)$ | Conditional | Yes | Yes | Yes |
+| 3 | Right Hand Left Hand Quantitative | $F(x,y)=G(x,y)$ | Conditional | Yes | Yes | Yes |
+| 4 | Twin Poles Global Tightrope Quantitative | $y-y_1=m(x-x_1)$ | Conditional | Yes | Yes | Yes |
+| 5 | Kool Quantitative | $y=\alpha x+\beta$ | Conditional | Yes | Yes | Yes |
+| 6 | Zero Circle Math Quantitative | $X=e^{i2\pi x/P}$ | Modulo $P$ | Circular | Yes | Yes |
+| 7 | Zero Circle Mathematics Quantitative (ZCMS) | $\Delta=\operatorname{Arg}(Y\overline X)$ | Modulo $P$ | Circular | Yes | Yes |
+| 8 | Unified X-to-Y Quantitative | $A=e^{i(\theta_x+\Delta/2)}$ | Modulo $P$ | Circular | Yes | Yes |
+| 9 | Meacham Quantitative | $\frac{x\sqrt{-y}}{y\sqrt{-x}}=\frac{-y\sqrt{x}}{-x\sqrt y}$ | Conditional | Conditional | Conditional | Conditional |
+| 10 | Integral Opposite Quantitative | $F(x)=\int f(x)\,dx$ | Conditional | Yes | Yes | Yes |
+| 11 | Frullani Quantitative | $\int_0^\infty\frac{f(bx)-f(ax)}x\,dx$ | Conditional | Conditional | Conditional | Conditional |
+| 12 | Antichrist Quantitative | $x=55A^2,\ y=A$ | Conditional | Yes | Yes | Yes |
+| 13 | Mod 420 Quantitative | $D(x,y)\equiv0\pmod{420}$ | Modulo 420 | Conditional | Yes | Yes |
+| 14 | Linear Reconstruction Quantitative | $y=mx+b$ | Yes* | Yes* | Yes | Yes |
+| 15 | Inverse Reconstruction Quantitative | $x=(y-b)/m$ | Yes* | Yes* | Yes | Yes |
+| 16 | Finite Difference Quantitative | $\Delta y_n=y_{n+1}-y_n$ | Conditional | Yes | Yes | Yes |
+| 17 | Polynomial Interpolation Quantitative | $p(x)=\sum_{k=0}^n a_kx^k$ | Yes* | Yes | Yes | Yes |
+| 18 | Lagrange Quantitative | $p(x)=\sum_i y_iL_i(x)$ | Yes* | Yes | Yes | Yes |
+| 19 | Newton Difference Quantitative | $p(x)=\sum_k c_k\prod_{j<k}(x-x_j)$ | Yes* | Yes | Yes | Yes |
+| 20 | Matrix Completion Quantitative | $M\approx UV^\mathsf T$ | Conditional | Conditional | Yes | Yes |
+| 21 | Bayesian Quantitative | $P(\theta\mid D)\propto P(D\mid\theta)P(\theta)$ | Probabilistic | Yes | Yes | Yes |
+| 22 | Kalman Quantitative | $\hat s_{t\mid t-1}=F\hat s_{t-1\mid t-1}$ | Estimated | Yes | Yes | Yes |
+| 23 | Least Squares Quantitative | $\min_{m,b}\sum_i(y_i-mx_i-b)^2$ | Estimated | Yes | Yes | Yes |
+| 24 | Chinese Remainder Quantitative | $x\equiv r_i\pmod{n_i}$ | Modular | Conditional | Yes | Yes |
+| 25 | Fourier Quantitative | $f(t)=\sum_k c_ke^{ik\omega t}$ | Conditional | Yes | Yes | Yes |
+| 26 | Differential Quantitative | $\frac{dy}{dx}=f(x,y)$ | Conditional | Yes | Yes | Yes |
+| 27 | Constraint Reconstruction Quantitative | $F_1(x,y)=0,\ F_2(x,y)=0$ | Yes* | Yes | Yes | Yes |
+| 28 | Parallel Slope Quantitative | $m_1=m_2$ | Conditional | Yes | Yes | Yes |
+| 29 | Arithmetic Sequence Quantitative | $a_n=a_1+(n-1)d$ | Yes* | Yes | Yes | Yes |
+| 30 | Geometric Sequence Quantitative | $a_n=a_1r^{n-1}$ | Yes* | Conditional | Yes | Yes |
+
+**Notes**
+
+- **Yes\*** means sufficient independent observations or constraints are required.
+- **Conditional** means the result depends on additional assumptions, input data, or domain restrictions.
+- The first five named systems use proposed operational mathematical structures, rather than independently established definitions.
+- Completing partial data or generating mathematical values does not by itself guarantee accurate real-world predictions.
+
+
+
 # Quantitative Systems: Consolidated Markdown Reference
 
 > Consolidated reconstruction from the available conversation context. This is not a verbatim export of every notebook reference. Proposed system names are retained; where a mathematical definition was not supplied, an explicit working definition is given rather than presenting it as established mathematics.
