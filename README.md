@@ -44,6 +44,55 @@ Additional systems are included according to their ability to reconstruct missin
 - The first five named systems use proposed operational mathematical structures, rather than independently established definitions.
 - Completing partial data or generating mathematical values does not by itself guarantee accurate real-world predictions.
 
+# Integral Opposite Quantitative Integrals
+
+## Quantitative Integral
+
+∫ f(x) dx = F(x) + C
+
+## Quantitative Derivative
+
+df/dt = limₕ→₀ [(f(t+h) − f(t))/h]
+
+## Integral Opposite Quantitative
+
+f′(x) = −y
+
+dy/dx = −f″(x)
+
+## Quantitative Opposite Relationship
+
+f′(x) = −y(x)
+
+f(x) = −∫ y(x) dx + C
+
+## Quantitative Inverse Operations
+
+d/dx [∫ f(x) dx] = f(x)
+
+∫ [df/dx] dx = f(x) + C
+
+## Quantitative Opposite Symbols
+
+Integration:       ∫ f(x) dx
+
+Differentiation:   d/dx
+
+Derivative:        f′(x)
+
+Opposite Derivative: −f′(x)
+
+## Unified Integral Opposite Quantitative System
+
+∫ f(x) dx = F(x) + C
+
+F′(x) = f(x)
+
+f′(x) = −y(x)
+
+f(x) = −∫ y(x) dx + C
+
+
 MOD 420 Reference from Public Domain, see license at the bottom of the readme
 # MOD 420 QUANTITATIVE SYSTEM
 
