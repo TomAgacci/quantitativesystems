@@ -112,6 +112,34 @@ f′(x) = −y(x)
 
 f(x) = −∫ y(x) dx + C
 
+# Integral Opposite Quantitative Integrals
+
+∫ f(x) dx
+
+df/dt = limₕ→₀ [(f(t+h) − f(t))/h]
+
+f′(x) = −y
+
+∫ f′(x) dx = f(x) + C
+
+f′(x) = −y(x)
+
+f(x) = −∫ y(x) dx + C
+
+# Integral and Derivative Symbols
+
+∫ f(x) dx
+
+d/dx
+
+f′(x)
+
+# Integral Opposite Quantitative Relationship
+
+d/dx [∫ f(x) dx] = f(x)
+
+∫ [df/dx] dx = f(x) + C
+
 ------------------------------------------------------------------------------------
 MOD 420 Reference from Public Domain, see license at the bottom of the readme
 # MOD 420 QUANTITATIVE SYSTEM
