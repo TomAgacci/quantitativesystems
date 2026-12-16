@@ -39,6 +39,11 @@ Additional systems are included according to their ability to reconstruct missin
 
 **Notes**
 
+- **Yes\*** means sufficient independent observations or constraints are required.
+- **Conditional** means the result depends on additional assumptions, input data, or domain restrictions.
+- The first five named systems use proposed operational mathematical structures, rather than independently established definitions.
+- Completing partial data or generating mathematical values does not by itself guarantee accurate real-world predictions.
+
 # Zero Circle Math Quantitative: Modulo P
 
 X = e⁽ⁱ²πˣ⁄ᴾ⁾
@@ -58,11 +63,6 @@ x ≡ y − PΔxy/(2π) (mod P)
 P > 0
 
 k ∈ ℤ
-
-- **Yes\*** means sufficient independent observations or constraints are required.
-- **Conditional** means the result depends on additional assumptions, input data, or domain restrictions.
-- The first five named systems use proposed operational mathematical structures, rather than independently established definitions.
-- Completing partial data or generating mathematical values does not by itself guarantee accurate real-world predictions.
 
 # Integral Opposite Quantitative Integrals
 
