@@ -1,7 +1,7 @@
 # QUANTITATIVE MATHEMATICS
 ## COPYRIGHT AND LICENSE
 
-Copyright © 2026 Tama Smith.
+Copyright © 2026 Maximillian C Smith.
 
 All original mathematical documentation, explanations,
 illustrations, notation, and associated written materials
