@@ -18,7 +18,7 @@ Additional systems are included according to their ability to reconstruct missin
 | 10 | Integral Opposite Quantitative | $F(x)=\int f(x)\,dx$ | Conditional | Yes | Yes | Yes |
 | 11 | Frullani Quantitative | $\int_0^\infty\frac{f(bx)-f(ax)}x\,dx$ | Conditional | Conditional | Conditional | Conditional |
 | 12 | Antichrist Quantitative | ∞[x] = 0∞ [x>1, x≠1] | Yes | Yes | Yes | Yes |
-| 13 | Mod 420 Quantitative | $D(x,y)\equiv0\pmod{420}$ | Modulo 420 | Conditional to Module 420 | Yes | Yes |
+| 13 | Mod 420 Quantitative | $D(x,y)\equiv0\pmod{420}$ | Modulo 420 | Conditional to Modulo 420 | Yes | Yes |
 | 14 | Linear Reconstruction Quantitative | $y=mx+b$ | Yes* | Yes* | Yes | Yes |
 | 15 | Inverse Reconstruction Quantitative | $x=(y-b)/m$ | Yes* | Yes* | Yes | Yes |
 | 16 | Finite Difference Quantitative | $\Delta y_n=y_{n+1}-y_n$ | Conditional | Yes | Yes | Yes |
