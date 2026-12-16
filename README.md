@@ -14,7 +14,7 @@ Additional systems are included according to their ability to reconstruct missin
 | 6 | Zero Circle Math Quantitative | $X=e^{i2\pi x/P}$ | Modulo $P$ | Circular | Yes | Yes |
 | 7 | Zero Circle Mathematics Quantitative (ZCMS) | $\Delta=\operatorname{Arg}(Y\overline X)$ | Modulo $P$ | Circular | Yes | Yes |
 | 8 | Unified X-to-Y Quantitative | $A=e^{i(\theta_x+\Delta/2)}$ | Modulo $P$ | Circular | Yes | Yes |
-| 9 | Meacham Quantitative | $\frac{x\sqrt{-y}}{y\sqrt{-x}}=\frac{-y\sqrt{x}}{-x\sqrt y}$ | Conditional | Conditional | Conditional | Conditional |
+| 9 | Meacham Quantitative | $\frac{x\sqrt{-y}}{y\sqrt{-x}}=\frac{-y\sqrt{x}}{-x\sqrt y}$ | Yes | Yes | Yes | Yes |
 | 10 | Integral Opposite Quantitative | $F(x)=\int f(x)\,dx$ | Conditional | Yes | Yes | Yes |
 | 11 | Frullani Quantitative | $\int_0^\infty\frac{f(bx)-f(ax)}x\,dx$ | Conditional | Conditional | Conditional | Conditional |
 | 12 | Antichrist Quantitative | ∞[x] = 0∞ [x>1, x≠1] | Conditional | Yes | Yes | Yes |
