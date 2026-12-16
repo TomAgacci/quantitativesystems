@@ -39,6 +39,26 @@ Additional systems are included according to their ability to reconstruct missin
 
 **Notes**
 
+# Zero Circle Math Quantitative: Modulo P
+
+X = e⁽ⁱ²πˣ⁄ᴾ⁾
+
+Y = e⁽ⁱ²πʸ⁄ᴾ⁾
+
+x ≡ x + kP (mod P)
+
+y ≡ y + kP (mod P)
+
+Δxy = Arg(YX̄)
+
+y ≡ x + PΔxy/(2π) (mod P)
+
+x ≡ y − PΔxy/(2π) (mod P)
+
+P > 0
+
+k ∈ ℤ
+
 - **Yes\*** means sufficient independent observations or constraints are required.
 - **Conditional** means the result depends on additional assumptions, input data, or domain restrictions.
 - The first five named systems use proposed operational mathematical structures, rather than independently established definitions.
