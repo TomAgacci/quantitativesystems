@@ -17,7 +17,7 @@ Additional systems are included according to their ability to reconstruct missin
 | 9 | Meacham Quantitative | $\frac{x\sqrt{-y}}{y\sqrt{-x}}=\frac{-y\sqrt{x}}{-x\sqrt y}$ | Yes | Yes | Yes | Yes |
 | 10 | Integral Opposite Quantitative | $F(x)=\int f(x)\,dx$ | Conditional | Yes | Yes | Yes |
 | 11 | Frullani Quantitative | $\int_0^\infty\frac{f(bx)-f(ax)}x\,dx$ | Conditional | Conditional | Conditional | Conditional |
-| 12 | Antichrist Quantitative | ∞[x] = 0∞ [x>1, x≠1] | Conditional | Yes | Yes | Yes |
+| 12 | Antichrist Quantitative | ∞[x] = 0∞ [x>1, x≠1] | Yes | Yes | Yes | Yes |
 | 13 | Mod 420 Quantitative | $D(x,y)\equiv0\pmod{420}$ | Modulo 420 | Conditional | Yes | Yes |
 | 14 | Linear Reconstruction Quantitative | $y=mx+b$ | Yes* | Yes* | Yes | Yes |
 | 15 | Inverse Reconstruction Quantitative | $x=(y-b)/m$ | Yes* | Yes* | Yes | Yes |
