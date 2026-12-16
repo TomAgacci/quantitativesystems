@@ -44,7 +44,999 @@ Additional systems are included according to their ability to reconstruct missin
 - The first five named systems use proposed operational mathematical structures, rather than independently established definitions.
 - Completing partial data or generating mathematical values does not by itself guarantee accurate real-world predictions.
 
+MOD 420 Reference from Public Domain, see license at the bottom of the readme
+# MOD 420 QUANTITATIVE SYSTEM
 
+## 1. WORKED EXAMPLE TEMPLATE
+
+### ENTERED EQUATION
+
+$$
+A(x,y)=B(x,y)
+$$
+
+---
+
+### STEP 1: MOVE TO ONE SIDE
+
+$$
+D(x,y)=A(x,y)-B(x,y)
+$$
+
+Solve:
+
+$$
+\boxed{D(x,y)\equiv0\pmod{420}}
+$$
+
+---
+
+### STEP 2: REDUCE THROUGH 4 · 3 · 5 · 7
+
+#### MOD 4
+
+$$
+D(x,y)\equiv0\pmod4
+$$
+
+$$
+x_4=\underline{\qquad}
+$$
+
+$$
+y_4=\underline{\qquad}
+$$
+
+#### MOD 3
+
+$$
+D(x,y)\equiv0\pmod3
+$$
+
+$$
+x_3=\underline{\qquad}
+$$
+
+$$
+y_3=\underline{\qquad}
+$$
+
+#### MOD 5
+
+$$
+D(x,y)\equiv0\pmod5
+$$
+
+$$
+x_5=\underline{\qquad}
+$$
+
+$$
+y_5=\underline{\qquad}
+$$
+
+#### MOD 7
+
+$$
+D(x,y)\equiv0\pmod7
+$$
+
+$$
+x_7=\underline{\qquad}
+$$
+
+$$
+y_7=\underline{\qquad}
+$$
+
+**Instruction:** Record every valid residue pair for each modulus.
+
+---
+
+### STEP 3: RECONSTRUCT X
+
+$$
+\boxed{
+x\equiv105x_4+280x_3+336x_5+120x_7
+\pmod{420}
+}
+$$
+
+Substitute:
+
+$$
+\begin{aligned}
+x\equiv{}&
+105(\underline{\qquad})\\
+&+280(\underline{\qquad})\\
+&+336(\underline{\qquad})\\
+&+120(\underline{\qquad})
+\pmod{420}
+\end{aligned}
+$$
+
+Result:
+
+$$
+\boxed{x\equiv\underline{\qquad}\pmod{420}}
+$$
+
+---
+
+### STEP 4: RECONSTRUCT Y
+
+$$
+\boxed{
+y\equiv105y_4+280y_3+336y_5+120y_7
+\pmod{420}
+}
+$$
+
+Substitute:
+
+$$
+\begin{aligned}
+y\equiv{}&
+105(\underline{\qquad})\\
+&+280(\underline{\qquad})\\
+&+336(\underline{\qquad})\\
+&+120(\underline{\qquad})
+\pmod{420}
+\end{aligned}
+$$
+
+Result:
+
+$$
+\boxed{y\equiv\underline{\qquad}\pmod{420}}
+$$
+
+---
+
+### STEP 5: OPTIONAL X/Y MIX
+
+If:
+
+$$
+\gcd(x,420)=\gcd(y,420)=1
+$$
+
+Define:
+
+$$
+\boxed{z\equiv xy^{-1}\pmod{420}}
+$$
+
+#### XANDYMIX
+
+$$
+xy^{-1}\equiv\underline{\qquad}\pmod{420}
+$$
+
+#### YANDXMIX
+
+$$
+yx^{-1}\equiv\underline{\qquad}\pmod{420}
+$$
+
+If:
+
+$$
+\text{XANDYMIX}=\text{YANDXMIX}
+$$
+
+Then:
+
+$$
+z\equiv z^{-1}\pmod{420}
+$$
+
+Therefore:
+
+$$
+\boxed{z^2\equiv1\pmod{420}}
+$$
+
+---
+
+### STEP 6: REDUCE Z
+
+$$
+\begin{aligned}
+z_4&=z\bmod4=\underline{\qquad}\\
+z_3&=z\bmod3=\underline{\qquad}\\
+z_5&=z\bmod5=\underline{\qquad}\\
+z_7&=z\bmod7=\underline{\qquad}
+\end{aligned}
+$$
+
+#### RECONSTRUCT Z
+
+$$
+\boxed{
+z\equiv105z_4+280z_3+336z_5+120z_7
+\pmod{420}
+}
+$$
+
+Substitute:
+
+$$
+\begin{aligned}
+z\equiv{}&
+105(\underline{\qquad})\\
+&+280(\underline{\qquad})\\
+&+336(\underline{\qquad})\\
+&+120(\underline{\qquad})
+\pmod{420}
+\end{aligned}
+$$
+
+Result:
+
+$$
+\boxed{z\equiv\underline{\qquad}\pmod{420}}
+$$
+
+---
+
+### STEP 7: VERIFY
+
+#### Original Relationship
+
+$$
+A(x,y)=B(x,y)
+$$
+
+#### Insert Reconstructed Variables
+
+$$
+x=\underline{\qquad}
+$$
+
+$$
+y=\underline{\qquad}
+$$
+
+#### Left Side
+
+$$
+A(x,y)=\underline{\qquad}
+$$
+
+#### Right Side
+
+$$
+B(x,y)=\underline{\qquad}
+$$
+
+#### Verification
+
+$$
+\boxed{A(x,y)\stackrel{?}{=}B(x,y)}
+$$
+
+Result:
+
+**[ PASS / FAIL ]**
+
+**Important:** A modular solution guarantees only:
+
+$$
+A(x,y)\equiv B(x,y)\pmod{420}
+$$
+
+An exact equality must be verified separately.
+
+---
+
+## FINISHED QUANTITATIVE RESULT
+
+$$
+\boxed{
+\begin{aligned}
+x&\equiv\underline{\qquad}\pmod{420}\\
+y&\equiv\underline{\qquad}\pmod{420}\\
+z&\equiv\underline{\qquad}\pmod{420}
+\end{aligned}
+}
+$$
+
+---
+
+# 2. THE 420 REDUCTION SYSTEM
+
+## BASIC 420 RULE
+
+$$
+\boxed{
+420=\operatorname{LCM}(1,2,3,4,5,6,7)
+}
+$$
+
+Prime factorization:
+
+$$
+420=2^2\cdot3\cdot5\cdot7
+$$
+
+Therefore:
+
+$$
+\boxed{420=4\cdot3\cdot5\cdot7}
+$$
+
+Use the independent coprime moduli:
+
+$$
+\boxed{\{4,3,5,7\}}
+$$
+
+The moduli 1, 2, and 6 provide no additional
+independent information once these four
+moduli are included.
+
+---
+
+# 3. GENERAL QUANTITATIVE WORKSHEET
+
+For an entered mixed-variable relationship:
+
+$$
+A(x,y)=B(x,y)
+$$
+
+### INSTRUCTION 1
+
+Move everything to one side:
+
+$$
+D(x,y)=A(x,y)-B(x,y)
+$$
+
+### INSTRUCTION 2
+
+Reduce modulo 4:
+
+$$
+D(x,y)\equiv0\pmod4
+$$
+
+### INSTRUCTION 3
+
+Reduce modulo 3:
+
+$$
+D(x,y)\equiv0\pmod3
+$$
+
+### INSTRUCTION 4
+
+Reduce modulo 5:
+
+$$
+D(x,y)\equiv0\pmod5
+$$
+
+### INSTRUCTION 5
+
+Reduce modulo 7:
+
+$$
+D(x,y)\equiv0\pmod7
+$$
+
+### RECORD THE RESIDUES
+
+$$
+\boxed{
+\begin{aligned}
+x_4,\ x_3,\ x_5,\ x_7\\
+y_4,\ y_3,\ y_5,\ y_7
+\end{aligned}
+}
+$$
+
+Keep every valid residue branch.
+
+---
+
+# 4. QUANTITATIVE 420 RECONSTRUCTION
+
+## RECONSTRUCT X
+
+$$
+\boxed{
+x\equiv105x_4+280x_3+336x_5+120x_7
+\pmod{420}
+}
+$$
+
+## RECONSTRUCT Y
+
+$$
+\boxed{
+y\equiv105y_4+280y_3+336y_5+120y_7
+\pmod{420}
+}
+$$
+
+---
+
+## WHY THE COEFFICIENTS WORK
+
+| Coefficient | mod 4 | mod 3 | mod 5 | mod 7 |
+|---|---|---|---|---|
+| 105 | 1 | 0 | 0 | 0 |
+| 280 | 0 | 1 | 0 | 0 |
+| 336 | 0 | 0 | 1 | 0 |
+| 120 | 0 | 0 | 0 | 1 |
+
+Each coefficient reconstructs one residue
+without changing the other three.
+
+Mathematically:
+
+$$
+105\equiv
+\begin{cases}
+1\pmod4\\
+0\pmod3\\
+0\pmod5\\
+0\pmod7
+\end{cases}
+$$
+
+$$
+280\equiv
+\begin{cases}
+0\pmod4\\
+1\pmod3\\
+0\pmod5\\
+0\pmod7
+\end{cases}
+$$
+
+$$
+336\equiv
+\begin{cases}
+0\pmod4\\
+0\pmod3\\
+1\pmod5\\
+0\pmod7
+\end{cases}
+$$
+
+$$
+120\equiv
+\begin{cases}
+0\pmod4\\
+0\pmod3\\
+0\pmod5\\
+1\pmod7
+\end{cases}
+$$
+
+---
+
+# 5. X AND Y QUANTITATIVE MIX
+
+If both variables are invertible modulo 420:
+
+$$
+\gcd(x,420)=\gcd(y,420)=1
+$$
+
+Define:
+
+$$
+\boxed{
+\text{XANDYMIX}\equiv xy^{-1}\pmod{420}
+}
+$$
+
+$$
+\boxed{
+\text{YANDXMIX}\equiv yx^{-1}\pmod{420}
+}
+$$
+
+Set the two mixes equal:
+
+$$
+xy^{-1}\equiv yx^{-1}\pmod{420}
+$$
+
+Multiply both sides by:
+
+$$
+xy
+$$
+
+Therefore:
+
+$$
+x^2\equiv y^2\pmod{420}
+$$
+
+Move to one side:
+
+$$
+x^2-y^2\equiv0\pmod{420}
+$$
+
+Factor:
+
+$$
+\boxed{
+(x-y)(x+y)\equiv0\pmod{420}
+}
+$$
+
+---
+
+# 6. HIDDEN VARIABLE Z
+
+Define:
+
+$$
+\boxed{
+z\equiv xy^{-1}\pmod{420}
+}
+$$
+
+If:
+
+$$
+\text{XANDYMIX}=\text{YANDXMIX}
+$$
+
+Then:
+
+$$
+z\equiv z^{-1}\pmod{420}
+$$
+
+Multiply by z:
+
+$$
+z^2\equiv1\pmod{420}
+$$
+
+Therefore:
+
+$$
+\boxed{z^2\equiv1\pmod{420}}
+$$
+
+---
+
+# 7. REDUCE THE HIDDEN VARIABLE
+
+Reduce independently:
+
+$$
+z\equiv\pm1\pmod4
+$$
+
+$$
+z\equiv\pm1\pmod3
+$$
+
+$$
+z\equiv\pm1\pmod5
+$$
+
+$$
+z\equiv\pm1\pmod7
+$$
+
+Four independent sign choices give:
+
+$$
+\boxed{2^4=16}
+$$
+
+Therefore, there are 16 possible hidden
+values of z modulo 420.
+
+---
+
+# 8. THE 16 HIDDEN Z VALUES
+
+$$
+\boxed{
+\begin{aligned}
+z\in\{&
+1,\ 29,\ 41,\ 71,\\
+&139,\ 169,\ 181,\ 209,\\
+&211,\ 239,\ 251,\ 281,\\
+&349,\ 379,\ 391,\ 419
+\}
+\end{aligned}
+}
+$$
+
+Every value satisfies:
+
+$$
+\boxed{z^2\equiv1\pmod{420}}
+$$
+
+These are the complete solutions
+to the modular condition.
+
+---
+
+# 9. Z QUANTITATIVE RECONSTRUCTION
+
+Let:
+
+$$
+z_4=z\bmod4
+$$
+
+$$
+z_3=z\bmod3
+$$
+
+$$
+z_5=z\bmod5
+$$
+
+$$
+z_7=z\bmod7
+$$
+
+Reconstruct:
+
+$$
+\boxed{
+z\equiv105z_4+280z_3+336z_5+120z_7
+\pmod{420}
+}
+$$
+
+Once z is known:
+
+$$
+\boxed{x\equiv zy\pmod{420}}
+$$
+
+Because:
+
+$$
+z^{-1}\equiv z\pmod{420}
+$$
+
+Also:
+
+$$
+\boxed{y\equiv zx\pmod{420}}
+$$
+
+---
+
+# 10. COMPLETE QUANTITATIVE PAPER METHOD
+
+### INPUT
+
+$$
+\boxed{A(x,y)=B(x,y)}
+$$
+
+↓
+
+### REDUCTION
+
+$$
+\boxed{D(x,y)=A(x,y)-B(x,y)}
+$$
+
+↓
+
+### MODULAR DECOMPOSITION
+
+$$
+\boxed{
+\begin{aligned}
+D(x,y)&\equiv0\pmod4\\
+D(x,y)&\equiv0\pmod3\\
+D(x,y)&\equiv0\pmod5\\
+D(x,y)&\equiv0\pmod7
+\end{aligned}
+}
+$$
+
+↓
+
+### FIND RESIDUE PAIRS
+
+$$
+\boxed{
+\begin{aligned}
+&(x_4,y_4)\\
+&(x_3,y_3)\\
+&(x_5,y_5)\\
+&(x_7,y_7)
+\end{aligned}
+}
+$$
+
+↓
+
+### RECONSTRUCT MODULO 420
+
+$$
+\boxed{
+x\equiv105x_4+280x_3+336x_5+120x_7
+\pmod{420}
+}
+$$
+
+$$
+\boxed{
+y\equiv105y_4+280y_3+336y_5+120y_7
+\pmod{420}
+}
+$$
+
+↓
+
+### FIND HIDDEN VARIABLE
+
+When the modular inverses exist:
+
+$$
+\boxed{z\equiv xy^{-1}\pmod{420}}
+$$
+
+↓
+
+### TEST X/Y SYMMETRY
+
+If XANDYMIX = YANDXMIX:
+
+$$
+\boxed{z^2\equiv1\pmod{420}}
+$$
+
+↓
+
+### VERIFY ORIGINAL RELATIONSHIP
+
+$$
+\boxed{A(x,y)\stackrel{?}{=}B(x,y)}
+$$
+
+↓
+
+### FINAL RESULT
+
+$$
+\boxed{
+(x,y,z)\pmod{420}
+}
+$$
+
+---
+
+# 11. QUANTITATIVE SYSTEM RULES
+
+### RULE 1
+
+$$
+\operatorname{LCM}(1,2,3,4,5,6,7)=420
+$$
+
+### RULE 2
+
+$$
+420=4\cdot3\cdot5\cdot7
+$$
+
+### RULE 3
+
+Reduce through:
+
+$$
+\boxed{\{4,3,5,7\}}
+$$
+
+### RULE 4
+
+Reconstruct with:
+
+$$
+\boxed{\{105,280,336,120\}}
+$$
+
+### RULE 5
+
+Keep every valid residue branch.
+
+$$
+\boxed{
+\mathcal S=
+\{(x,y):D(x,y)\equiv0\pmod{420}\}
+}
+$$
+
+### RULE 6
+
+Modular division requires invertibility.
+
+$$
+\boxed{
+y^{-1}\pmod{420}
+\iff
+\gcd(y,420)=1
+}
+$$
+
+### RULE 7
+
+XANDYMIX = YANDXMIX implies:
+
+$$
+\boxed{x^2\equiv y^2\pmod{420}}
+$$
+
+### RULE 8
+
+With:
+
+$$
+z\equiv xy^{-1}\pmod{420}
+$$
+
+The symmetry condition becomes:
+
+$$
+\boxed{z^2\equiv1\pmod{420}}
+$$
+
+### RULE 9
+
+There are exactly 16 such residues.
+
+$$
+\boxed{|\mathcal Z|=16}
+$$
+
+Where:
+
+$$
+\mathcal Z=
+\{z\in\mathbb Z/420\mathbb Z:
+z^2\equiv1\pmod{420}\}
+$$
+
+### RULE 10
+
+One relationship can produce multiple
+valid variable pairs.
+
+$$
+\boxed{
+|\mathcal S|\ge1
+}
+$$
+
+When solutions exist, the number of solutions
+may be greater than one.
+
+An entered relationship does not automatically
+determine a unique pair.
+
+### RULE 11
+
+Always verify reconstructed variables
+in the original relationship.
+
+$$
+\boxed{
+A(x,y)\stackrel{?}{=}B(x,y)
+}
+$$
+
+Squaring, roots, division, and cancellation
+may introduce invalid candidates.
+
+---
+
+# 12. SHORT QUANTITATIVE FORM
+
+$$
+\boxed{A=B}
+$$
+
+↓
+
+$$
+\boxed{D=A-B}
+$$
+
+↓
+
+$$
+\boxed{\operatorname{REDUCE}\{4,3,5,7\}}
+$$
+
+↓
+
+$$
+\boxed{\operatorname{FIND}(x_m,y_m)}
+$$
+
+↓
+
+$$
+\boxed{
+\operatorname{RECONSTRUCT}
+\{105,280,336,120\}
+}
+$$
+
+↓
+
+$$
+\boxed{(x,y)\pmod{420}}
+$$
+
+↓
+
+$$
+\boxed{z\equiv xy^{-1}\pmod{420}}
+$$
+
+↓
+
+$$
+\boxed{z^2\equiv1\pmod{420}}
+$$
+
+When X/Y symmetry is imposed.
+
+↓
+
+$$
+\boxed{A(x,y)\stackrel{?}{=}B(x,y)}
+$$
+
+---
+
+# FINAL MOD 420 QUANTITATIVE SYSTEM
+
+$$
+\boxed{
+\begin{aligned}
+420&=4\cdot3\cdot5\cdot7\\[4pt]
+D(x,y)&=A(x,y)-B(x,y)\\[4pt]
+D(x,y)&\equiv0\pmod{420}\\[4pt]
+x&\equiv105x_4+280x_3+336x_5+120x_7
+\pmod{420}\\[4pt]
+y&\equiv105y_4+280y_3+336y_5+120y_7
+\pmod{420}\\[4pt]
+z&\equiv xy^{-1}\pmod{420}\\[4pt]
+z^2&\equiv1\pmod{420}
+\end{aligned}
+}
+$$
+
+**Conditions:**
+
+- x and y must be invertible modulo 420
+  when using XANDYMIX and YANDXMIX.
+- The condition z² ≡ 1 applies when
+  XANDYMIX = YANDXMIX.
+- All valid residue branches must be retained.
+- Reconstructed modular solutions must be
+  checked against the original relationship.
+- A unique x or y requires sufficient
+  independent mathematical constraints.
+
+**END OF MOD 420 QUANTITATIVE SYSTEM**
 
 # Quantitative Systems: Consolidated Markdown Reference
 
